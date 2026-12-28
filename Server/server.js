@@ -6,7 +6,9 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // 1. Middleware
-app.use(cors());
+app.use(cors({
+    origin: "https://women-safety-portal-seven.vercel.app",
+    credentials: true}));
 app.use(express.json());
 
 // 2. Connect to MongoDB
