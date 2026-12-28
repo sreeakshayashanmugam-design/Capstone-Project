@@ -13,7 +13,7 @@ function Login() {
         setError("");
 
         try {
-            const response = await fetch("http://localhost:5000/adminlogin",
+            const response = await fetch("https://women-safety-backend-9fin.onrender.com/adminlogin",
                 {
                     method: "POST",
                     headers: {
