@@ -3,7 +3,7 @@ const bcrypt = require("bcrypt");
 
 async function createAdmin() {
     await mongoose.connect(
-        "mongodb://localhost:27017/Women-Safty-Management"
+        "mongodb+srv://demo:2VnjRq23lpjQgHue@cluster0.bhbqaob.mongodb.net/Women-Safty-Management"
     );
 
     const Admin = mongoose.model("Admin", new mongoose.Schema({
