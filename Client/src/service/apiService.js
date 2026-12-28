@@ -1,6 +1,6 @@
 import axios from "axios"
 
-const API_URL = "https://women-safety-backend-9fin.onrender.com/"
+const API_URL = "https://women-safety-backend-9fin.onrender.com"
 
 export const checkStatus = async()=>
     {
