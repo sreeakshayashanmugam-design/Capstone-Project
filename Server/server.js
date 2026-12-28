@@ -10,7 +10,7 @@ app.use(cors());
 app.use(express.json());
 
 // 2. Connect to MongoDB
-mongoose.connect("mongodb://localhost:27017/Women-Safty-Management")
+mongoose.connect("mongodb+srv://demo:2VnjRq23lpjQgHue@cluster0.bhbqaob.mongodb.net/Women-Safty-Management")
     .then(() => {
         console.log("MongoDB connected successfully!");
         app.listen(PORT, () => {
